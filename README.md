@@ -1,5 +1,13 @@
 # AlgoVerse
 
+<p align="center">
+  <img src="./docs/readme-hero.svg" width="100%" alt="AlgoVerse — Full-stack TypeScript application" />
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> &nbsp;·&nbsp; <a href="#technology-stack">Technology Stack</a> &nbsp;·&nbsp; <a href="#project-structure">Project Structure</a> &nbsp;·&nbsp; <a href="#getting-started">Getting Started</a>
+</p>
+
 **A full-stack TypeScript application.**
 
 ## Overview
